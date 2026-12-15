@@ -1,0 +1,32 @@
+PLAN DE TESTS - TP UML et Java
+ID   | Scenario                           | Attendu                    | Obtenu                 | Statut
+-------------------------------------------------------------------------------------------------------
+T01  | Creation etudiant valide           | Reussite                   | conforme               | PASS
+T02  | Matricule duplique                 | Refus                      | IllegalArgumentException | PASS
+T03  | Enseignant dans deux departements  | Reussite                   | conforme               | PASS
+T04  | Retrait d'un departement           | Enseignant conserve        | conforme               | PASS
+T05  | Cours partage                      | Meme objet                 | conforme               | PASS
+T06  | Retrait cours d'un parcours        | Deux cotes synchronises    | conforme               | PASS
+T07  | Coefficient nul                    | Exception                  | IllegalArgumentException | PASS
+T08  | Inscription hors parcours          | Refus                      | IllegalArgumentException | PASS
+T09  | Inscription dupliquee              | Refus                      | IllegalArgumentException | PASS
+T10  | Note 25                            | Exception                  | IllegalArgumentException | PASS
+T11  | Note negative                      | Exception                  | IllegalArgumentException | PASS
+T12  | Note dupliquee                     | Refus                      | IllegalArgumentException | PASS
+T13  | Evaluation etrangere               | Refus                      | IllegalArgumentException | PASS
+T14  | Notes manquantes                   | Resultat incomplet         | conforme               | PASS
+T15  | Modification note                  | Moyenne recalculee         | conforme               | PASS
+T16  | Releve complet                     | Resultat exact             | conforme               | PASS
+T17  | Polymorphisme Evaluable            | Bonne methode executee     | conforme               | PASS
+T18  | Suppression inscription            | Notes retirees du modele   | conforme               | PASS
+-------------------------------------------------------------------------------------------------------
+Resultat : 18/18 tests reussis
+
+INSI University - RELEVE DE NOTES
+Annee : 2026-2027 | E001 Rakoto | L2 GLBD
+Matiere    Coef.   Note  Points
+Java           3     14      42
+UML            2     15      30
+BDD            2     12      24
+Total          7             96
+Moyenne : 13,71/20 Decision : ADMIS
